@@ -1,4 +1,5 @@
 package com.example.amgeapp
+
 data class ItemEstoque(
     val id: Int = 0,
     var nome: String = "",
